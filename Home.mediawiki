@@ -1,0 +1,5 @@
+Welcome to the 'Random Script' Wiki!
+
+Available Stuffs
+* [[TradinTable]]
+* [[MoreToolsEX]]
