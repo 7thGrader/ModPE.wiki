@@ -2,5 +2,9 @@
 == Features ==
 * Easy to use
 * Costs slimeball(Tradin-Token) for trading
-* Makes most of stuffs Renewable<ref>[http://minecraft.gamepedia.com/Renewable_resource]</ref>
+* Makes most of stuffs Renewable<ref>More info : [http://minecraft.gamepedia.com/Renewable_resource]</ref>
 * Lots of possible trades
+== Recipe List ==
+== Customize ==
+== Referances ==
+<references />
