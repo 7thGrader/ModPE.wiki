@@ -1,0 +1,6 @@
+<b>TradinTable</b> is the script which allows you to trade stuffs with your crafting table.
+== Features ==
+* Easy to use
+* Costs slimeball(Tradin-Token) for trading
+* Makes most of stuffs Renewable (More info : http://minecraft.gamepedia.com/Renewable_resource)
+* Lots of possible trades
