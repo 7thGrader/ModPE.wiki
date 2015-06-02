@@ -5,6 +5,12 @@
 * Makes most of stuffs Renewable<ref>More info : [http://minecraft.gamepedia.com/Renewable_resource]</ref>
 * Lots of possible trades
 == Recipe List ==
+<i>Note : &lt;-&gt; means tradeable with cost of a slimeball
+* 8 Stones + 1 Iron Ingot = 16 Slimeballs
+* 8 Stones + 1 Gold Ingot = 64 Slimeballs
+* 1 Emerald &lt;-&gt; 2 Diamond
+* 1 Diamond &lt;-&gt; 4 Gold Ingot
+* 1 Gold Ingot &lt;-&gt; 8 Iron Ingot
 == Customize ==
 == Referances ==
 <references />
