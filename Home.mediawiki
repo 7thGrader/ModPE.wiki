@@ -1,5 +1,9 @@
-Welcome to the 'Random Script' Wiki!
+Welcome to the Wiki!
 
 Available Stuffs
 * [[TradinTable]]
 * [[MoreToolsEX]]
+* [[MineComputer]]
+
+For Devs
+* [[CraftySky API]]
